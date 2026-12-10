@@ -1,5 +1,5 @@
 # Multi-stage build for TypeScript MCP Server
-FROM node:26.13.0-alpine@sha256:c6ad9e9c1d80f6eb607c26b4b0a132ff7a2344fad1c78ea3baa2a7d4c8de6d94 AS base
+FROM node:26.15.0-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS base
 
 # Install dumb-init for proper signal handling
 RUN apk add --no-cache dumb-init
