@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.10](https://github.com/env0/mcp-server/compare/1.1.9...1.1.10) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** Override minimatch to 11.0.8 or later ([#126](https://github.com/env0/mcp-server/issues/126)) ([ef82f96](https://github.com/env0/mcp-server/commit/ef82f9671b19828f2fd5402f8139cf4c98b9ca4e))
+* **deps:** Update dependency typescript to v7 ([#125](https://github.com/env0/mcp-server/issues/125)) ([8cacc16](https://github.com/env0/mcp-server/commit/8cacc16459059460a2c0a9ab9fb8de88c7dabe78))
+
 ## [1.1.9](https://github.com/env0/mcp-server/compare/1.1.8...1.1.9) (2026-12-18)
 
 
