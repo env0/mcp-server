@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.9](https://github.com/env0/mcp-server/compare/1.1.8...1.1.9) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** Update Node.js to v26.15.1 ([#127](https://github.com/env0/mcp-server/issues/127)) ([9602243](https://github.com/env0/mcp-server/commit/9602243b394b7c8e5b0a24f2411221e15d424a25))
+* **deps:** Update non-major ([#129](https://github.com/env0/mcp-server/issues/129)) ([1614dc5](https://github.com/env0/mcp-server/commit/1614dc536f074484025856b10fc5282ccde6457b))
+
 ## [1.1.8](https://github.com/env0/mcp-server/compare/1.1.7...1.1.8) (2026-11-04)
 
 
