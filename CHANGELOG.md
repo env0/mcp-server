@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.11](https://github.com/env0/mcp-server/compare/1.1.10...1.1.11) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** Update non-major ([#137](https://github.com/env0/mcp-server/issues/137)) ([46d1395](https://github.com/env0/mcp-server/commit/46d139588104f265e5696f7fb7680fe6c0069d2d))
+
 ## [1.1.10](https://github.com/env0/mcp-server/compare/1.1.9...1.1.10) (2026-12-18)
 
 
